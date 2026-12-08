@@ -44,8 +44,8 @@ function writeToClipboard(text) {
 
 function writeNewLinkToClipboard(text) {
   let newText = text
-    .replace("twitter.com", "fxtwitter.com")
-    .replace("x.com", "fixupx.com");
+    .replace("twitter.com", "cunnyx.com")
+    .replace("x.com", "cunnyx.com");
   // Remove Twitter tracking parameters
   let urlWithQueryParamsRemoved = removeQueryParams(newText, ["a", "s", "t"]);
   writeToClipboard(urlWithQueryParamsRemoved);
